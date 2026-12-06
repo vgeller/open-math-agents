@@ -1,0 +1,40 @@
+dedicated writer credits: 0/0 acknowledged
+18:59:13 budget (App token, limit 15000): core 13983, graphql 9987, queue 3470, busy 0/49
+18:59:13 review disk: 6336 MB free, checkout budget 49
+18:59:13 budget pace: 17 calls/min, 21 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+18:59:27 budget (App token, limit 15000): core 13980, graphql 9987, queue 3470, busy 0/49
+18:59:27 review disk: 6336 MB free, checkout budget 49
+18:59:27 budget pace: 15 calls/min, 21 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+18:59:43 budget (App token, limit 15000): core 13978, graphql 9987, queue 3473, busy 0/49
+18:59:43 review disk: 6336 MB free, checkout budget 49
+18:59:43 budget pace: 12 calls/min, 20 min to reset, slots allowed 16
+18:59:58 budget (App token, limit 15000): core 13976, graphql 9987, queue 3473, busy 0/49
+18:59:58 review disk: 6336 MB free, checkout budget 49
+18:59:58 budget pace: 10 calls/min, 20 min to reset, slots allowed 16
+merger: deferring checkout copy (6336 MiB free, 6618 MiB needed with reserve)
+dedicated writer credits: 0/0 acknowledged
+19:00:12 budget (App token, limit 15000): core 13973, graphql 9987, queue 3475, busy 0/49
+19:00:12 review disk: 6336 MB free, checkout budget 49
+19:00:12 budget pace: 10 calls/min, 20 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+19:00:27 budget (App token, limit 15000): core 13970, graphql 9987, queue 3475, busy 0/49
+19:00:27 review disk: 6336 MB free, checkout budget 49
+19:00:27 budget pace: 10 calls/min, 20 min to reset, slots allowed 16
+19:00:42 budget (App token, limit 15000): core 13969, graphql 9987, queue 3477, busy 0/49
+19:00:42 review disk: 6336 MB free, checkout budget 49
+19:00:42 budget pace: 8 calls/min, 19 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+19:00:57 budget (App token, limit 15000): core 13964, graphql 9987, queue 3477, busy 0/49
+19:00:57 review disk: 6336 MB free, checkout budget 49
+19:00:57 budget pace: 12 calls/min, 19 min to reset, slots allowed 16
+merger: deferring checkout copy (6336 MiB free, 6618 MiB needed with reserve)
+dedicated writer credits: 0/0 acknowledged
+19:01:13 budget (App token, limit 15000): core 13961, graphql 9987, queue 3482, busy 0/49
+19:01:13 review disk: 6336 MB free, checkout budget 49
+19:01:13 budget pace: 11 calls/min, 19 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+19:01:27 budget (App token, limit 15000): core 13958, graphql 9987, queue 3482, busy 0/49
+19:01:28 review disk: 6336 MB free, checkout budget 49
+19:01:28 budget pace: 11 calls/min, 19 min to reset, slots allowed 16
